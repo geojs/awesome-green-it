@@ -149,6 +149,7 @@ service - 2021
   - [Calculatrice impact environnemental pro](https://institutnr.org/calculatrice/impact-environnemental-numerique-inr.html) - Decathlon a créé, en partenariat avec l'INR, une calculatrice qui permet de calculer simplement son impact numérique professionnel
   - [Paper Calculator](https://c.environmentalpaper.org/) - calculez votre impact environnemental de l'impression papier
   - - [Huit questions d'arbitrage (Perennova)](https://perennova-eco.github.io) - auto-diagnostic en 8 questions pour arbitrer l'éco-conception d'un service numérique : score sur 100, palier de maturité et deux leviers prioritaires ; sans inscription ni traceur, adossé au RGESN (code MIT)
+  - [Calculateur d'empreinte carbone de l'IA (SOMA AI)](https://somaai.earth/ai-footprint/calculator) - estimation gratuite et sans inscription du CO₂e, de l'électricité et de l'eau des outils d'IA d'une organisation (ChatGPT, Microsoft 365 Copilot, Claude, Gemini, GitHub Copilot, API d'IA), par équipe et par outil, avec une fourchette (interface en anglais)
       
 - Développeurs
   - [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) - Measure energy consumption and carbon emissions of software - Timelines, git-integration, Comparions, Dashboards and Optimizations included  

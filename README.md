@@ -159,7 +159,6 @@ service - 2021
   - [Eco Index Audit](https://github.com/EmmanuelDemey/eco-index-audit) - librairie permattant d'exécuter EcoIndex dans un pipeline d'Intégration Continue et dans des tests Cypress
   - [PAGIEL](https://github.com/Zenika/pagiel) - un outil de monitoring d'indicateurs environnementaux d'un projet web, fait pour être intégré dans des pipelines de déploiement continu
   - [Kastor](https://kastor.green/) - audit d'écoconception pour les sites et les applications web dans le cadre du numérique responsable et du green IT (audit basé sur le GR491)
-  - [GreenFrame](https://github.com/marmelab/greenframe-cli) - estimate the carbon footprint of a user scenario on a web application 
   - [Ecometer](http://ecometer.org/) - a tool for assessing websites' ecodesign maturity
   - [ecoCode](https://github.com/green-code-initiative/ecoCode) - reduce the environmental footprint of your software applications with this cutting-edge sonarQube plugin
   - [ecoCode Mobile](https://github.com/green-code-initiative/ecoCode-mobile) - plugin SonarQube dédié à l'analyse de qualité verte du code des projets Android 
@@ -175,7 +174,7 @@ service - 2021
   - [The Computer Language Benchmark Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/) - measured : "Which programming language is fastest?"
     
 - DevOps / GreenOps
-  - [Argos](https://github.com/marmelab/argos) - docker monitoring experiment, auditing Reporter for Greener Ops Strategies
+  - [GreenFrame](https://github.com/marmelab/greenframe-cli) - estimate the carbon footprint of a user scenario on a web application 
   - [Boagent](https://github.com/Boavizta/boagent) - Un agent modulaire pour évaluer les impacts environnementaux d'un serveur ou d'une application sur un serveur.
   - [DailyClean](https://github.com/AxaFrance/dailyclean) -  Save The planet by auto turn off your pods on kubernetes Topics
   - [PowerAPI](http://powerapi.org/) - a middleware toolkit for building software-defined power meters. Software-defined power meters are configurable software libraries that can estimate the power consumption of software in real-time

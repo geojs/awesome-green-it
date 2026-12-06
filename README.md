@@ -1,4 +1,4 @@
-# awesome-green-it
+# awesome-green-it 🌱
 
 Une liste de liens sur le [numérique responsable](https://www.greenit.fr/definition/).
 
@@ -196,8 +196,8 @@ service - 2021
 
 ## Awesome lists
 
-- https://github.com/greenit-community/awesome-numerique-responsable
-- https://github.com/supertanuki/numeriqueEcoResponsable
-- https://github.com/alvessteve/awesome-green-it/
-- https://gitlab.inria.fr/qguillot/greenit-resources
-- https://olegoaer.perso.univ-pau.fr/green-code.html
+- [Awesome Green AI](https://github.com/samuelrince/awesome-green-ai) - A curated list of awesome Green AI resources and tools to reduce the environmental impacts of using and deploying AI.
+- [Awesome Numérique Responsable](https://github.com/greenit-community/awesome-numerique-responsable) - Une liste de ressources awesome pour un numérique responsable.
+- [Numérique et environnement](https://github.com/supertanuki/numeriqueEcoResponsable) - Liste des ressources et de l'écosystème sur le sujet du numérique éco-responsable c'est à dire la prise en compte des impacts environnementaux du numérique.
+- [awesome-green-it](https://github.com/alvessteve/awesome-green-it/) - An awesome list of sites/books/tools/podcasts about green IT and sustainable software engineering.
+- [green-code](https://olegoaer.perso.univ-pau.fr/green-code.html) - Liste d'Olivier Le Goaër - Sciences du logiciel LIUPPA · Université de Pau.
